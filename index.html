@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52sYoga 網頁設計 — 部署測試</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fdfbf9;
+    font-family: "Noto Sans TC", sans-serif;
+    color: #3a3a3a;
+  }
+  main {
+    text-align: center;
+    padding: 2rem;
+  }
+  h1 {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  p {
+    color: #6b6b6b;
+  }
+  time {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: #b3b3b3;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>52sYoga 網頁設計 — 部署管道測試</h1>
+  <p>這頁只是用來確認 GitHub Pages 自動部署有跑通，還不是正式設計稿。</p>
+  <time id="ts"></time>
+</main>
+<script>
+  document.getElementById("ts").textContent = "最後更新：" + new Date().toISOString();
+</script>
+</body>
+</html>
